@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data files (users must download from source)
+data/raw/WESAD/
+data/raw/PPG-DaLiA/
+data/processed/*.csv
+data/combined/*.csv
+
+# Keep directory structure
+!data/raw/README.md
+!data/processed/.gitkeep
+!data/combined/.gitkeep
+
+# Outputs (can be regenerated)
+outputs/figures/*.png
+outputs/figures/*.pdf
+outputs/tables/*.csv
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+
+# Results (can be regenerated)
+results/
+
+# OS files
+.DS_Store
+Thumbs.db
